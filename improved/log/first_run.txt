@@ -1,0 +1,31 @@
+column binary_all: applications with a weight other than 0: 10
+ability names that match on both sides: 52; O*NET codes: 968
+rows left per O*NET code after the removal of repeated rows: 1 to 1
+occupations: 774 with abilities, 841 in the occupation list, 774 in both and kept
+column only_languagemodeling: applications with a weight other than 0: language modeling
+column only_generatingimages: applications with a weight other than 0: generating images
+printed list lm: PDF pages 18 to 43, 774 rows, ranks 1 to 774 with no gap: True
+printed list ig: PDF pages 44 to 69, 774 rows, ranks 1 to 774 with no gap: True
+[passed] 1. language modeling, workbook: same 774 codes, every score equal at three decimals: 774 of 774 equal; codes the same: True; largest gap before rounding 5.0e-07
+[passed] 1. image generation, workbook: same 774 codes, every score equal at three decimals: 774 of 774 equal; codes the same: True; largest gap before rounding 5.0e-07
+[passed] 2. language modeling, list printed in the paper: same 774 codes, every score equal at three decimals: 774 of 774 equal; codes the same: True
+      ranks that differ from the printed ones: 0
+      rank 1, 41-9041: ours 1.926, printed 1.926
+      rank 774, 51-6021: ours -1.854, printed -1.854
+[passed] 2. image generation, list printed in the paper: same 774 codes, every score equal at three decimals: 774 of 774 equal; codes the same: True
+      ranks that differ from the printed ones: 0
+      rank 1, 27-1025: ours 2.421, printed 2.421
+      rank 774, 27-2031: ours -3.655, printed -3.655
+[passed] 3. correlation lm with aggregate (PDF p. 10): ours 0.97898, printed 0.979
+[passed] 3. correlation ig with aggregate (PDF p. 10): ours 0.85318, printed 0.853
+[FAILED] 3. correlation ig with lm (PDF p. 10): ours 0.73879, printed 0.734
+[passed] 4. language modeling: standard deviation of the raw score in percent of its mean (PDF p. 2): ours 14.606, printed 14.6
+[passed] 4. image generation: standard deviation of the raw score in percent of its mean (PDF p. 2): ours 4.592, printed 4.6
+[passed] 5. mean raw score higher for language, p < 0.01 (PDF p. 2, lines 150 to 152 of the do-file): means 0.5860 and 0.5550, paired t 12.53, p 5.4e-36
+[passed] 6. Must fail: language modeling scores against the image generation workbook: fails the rule, 1 of 774 equal; largest gap 3.354
+[passed] 6. Must fail: language modeling scores against the image generation printed list: fails the rule, 1 of 774 equal
+[passed] 6. Must fail: image generation scores against the language modeling workbook: fails the rule, 1 of 774 equal; largest gap 3.354
+[passed] 6. Must fail: image generation scores against the language modeling printed list: fails the rule, 1 of 774 equal
+7. Figure 1, no target: language modeling score on median salary, 667 occupations: 0.0174 per 1,000 dollars, correlation 0.473
+7. Figure 1, no target: image generation score on median salary, 667 occupations: 0.0208 per 1,000 dollars, correlation 0.572
+NOT ALL CHECKS PASSED

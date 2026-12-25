@@ -1,0 +1,30 @@
+FROZEN BEFORE ANY RUN. Study 482, "Occupational Heterogeneity in Exposure to Generative AI". Thu Dec 24 21:17:23 PST 2026
+
+MAIN NUMBER: the exposure scores of 774 occupations to language modeling and to image generation: Supplementary Materials 2 and Appendix 3 of the working paper (PDF pages 18 to 69) and the sheets
+"LM AIOE" and "IG AIOE" of the authors' two workbooks.
+
+MATCH RULE, word for word from the plan:
+"774 scores for each of the two applications. Match rule, fixed now: the same codes, and every score equal at three decimals, in both the workbooks and the printed lists."
+
+HOW IT IS APPLIED: our score and the workbook's score are each written with seven significant digits (what Stata's single precision holds), then rounded to three decimals, halves away from
+zero (as Excel and Stata show a number). They must be the same text, and the same as the text printed in the paper. A miss is reported as a miss, with the unrounded gap beside it.
+
+STOP (plan): either score fails on more than 5 occupations after one search for the cause.
+TEST THAT MUST FAIL (plan): "the language scores against the image column". Run in both directions, on the workbooks and on the printed lists.
+
+FURTHER CHECKS, numbers printed in the paper: correlation of the language score with the original score 0.979 (PDF p. 10); image with original 0.853; image with language 0.734 (PDF p. 10);
+standard deviation of the raw score 14.6% of its mean for language, 4.6% for image (PDF p. 2); the mean raw score is higher for language, t-test p < 0.01 (PDF p. 2).
+OPTIONAL: Figure 1, median salary: the slope only. The paper prints no number for it.
+
+CHOICES THE CODE LEAVES OPEN
+- Precision: Stata keeps a new variable in single precision by default and calculates in double. We do the same: every "gen" and "egen" result is stored in single precision. xpose is taken
+  to store in single precision too (from its help text as we remember it; Stata was not run).
+- Standard deviation: n minus 1, over the occupations kept after the match with the occupation list (line 118).
+- Order: averages over the O*NET codes of an occupation first, then the division (lines 97 to 107), as in the code.
+- The t-test is paired, as "ttest a = b" is in Stata.
+- Rank in the printed lists: unrounded score, descending; ties by the order of the paper are not tested.
+
+ALREADY SEEN: the language half was computed on 22 December 2026 for "How will Language Modelers like ChatGPT Affect Occupations and Industries?" (in double precision): 774 of 774 within 0.0000012 of
+the sheet, and 773 of 774 at the printed digits of that paper's list, the other one a rounding case (-0.158 printed, -0.1585000 ours). The correlation 0.979 was matched there too. The census reading
+found that the image list has one rounding case between the authors' own workbook (-1.9685) and their paper (-1.969), SOC 47-2171. The image half was never computed by us before.
+PLAN SLIP, no effect: the unpacked folder on the disk no longer holds abilities_2020.dta. It was taken from the authors' original zip (sha256 as recorded).
