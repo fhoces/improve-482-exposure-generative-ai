@@ -5,8 +5,8 @@
 | Study | Occupational Heterogeneity in Exposure to Generative AI |
 | Authors | Edward Felten, Manav Raj and Robert Seamans, 2023 |
 | Version used | Working paper of April 2023, 69 pages, https://www.econbiz.de/Record/occupational-heterogeneity-in-exposure-to-generative-ai-felten-edward/10014345039 (catalogue record) |
-| Census score before | 4 of 7: licensed software, needs Stata |
-| Census score after | 6 of 7: runs from the processed data the authors posted and the main output matches; marks "our translation" and "the authors' processed data". |
+| Census score before | 3 of 6: licensed software, needs Stata |
+| Census score after | 5 of 6: runs from the processed data the authors posted and the main output matches; marks "our translation" and "the authors' processed data". |
 | Date | 24 December 2026 |
 | Done by | Claude Opus 5.6, from a plan by the same model, and checked by a second agent, under the census project's improvement protocol |
 | Cost | 1.96 dollars at API list prices: 1.07 for the searches, the code and its checks and 0.89 for the second check and this repository. The same agents did another study at the same time, and the cost is divided between the studies |
@@ -14,7 +14,7 @@
 ## 1. Summary
 The authors posted their data and code, but the code needs Stata, a paid program. This work translates to Python the part that
 scores how exposed each occupation is to language modeling and to image generation. All 1,548 scores equal the ones printed in the
-paper, at three decimals, which moves the study from 4 to 6 of 7.
+paper, at three decimals, which moves the study from 3 to 5 of 6.
 
 ## 2. What the authors published
 - **GitHub**, https://github.com/AIOE-Data/AIOE, no license stated: two Stata programs, the data they read, and three Excel files
@@ -77,7 +77,7 @@ computed here for the first time.
 
 ## 5. What it does not do
 - It does not start from raw data. The table that links AI applications to abilities is an average of survey answers, and the answers
-  are not published. The O*NET file is the authors' extract. This is why the level is 6 and not 7.
+  are not published. The O*NET file is the authors' extract. This is why the level is 5 and not 6.
 - It does not draw Figures 1 and 2 or make the regression tables. For the first panel of Figure 1 it gives only a slope: 1,000 dollars
   more in median salary goes with 0.017 more in the language score and 0.021 more in the image score (667 occupations). The paper
   prints no number to compare with.
